@@ -1,0 +1,5 @@
+CREATE TABLE Students3 (id INT,name VARCHAR(50),age INT);
+INSERT INTO Students3 VALUES (1,'JOHN' , 20);
+INSERT INTO Students3 VALUES (1,'JOHNson' , 20);
+
+SELECT * FROM Students3;

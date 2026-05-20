@@ -1,0 +1,10 @@
+CREATE TABLE Amount (Id INT , name VARCHAR (20) , fee INT );
+INSERT INTO Amount VALUES  (1, 'SIYA' , 2000) ;
+INSERT INTO Amount VALUES  (2, 'REEMA ' ,500);
+INSERT INTO Amount VALUES (3, 'TINU' , 1999);
+INSERT INTO Amount VALUES (4,' BINU' , 899);
+INSERT INTO Amount VALUES (5, 'SUMA' , 654);
+SELECT * FROM Amount ;
+DELETE FROM Amount WHERE name = 'REEMA' ;
+
+
